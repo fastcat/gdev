@@ -11,7 +11,7 @@ require (
 	fastcat.org/go/gdev/addons/postgres v0.17.0
 	github.com/go-chi/chi/v5 v5.5.0
 	github.com/jackc/pgx/v5 v5.13.0
-	github.com/mattn/go-sqlite3 v1.14.52
+	github.com/mattn/go-sqlite3 v1.14.53
 	github.com/stretchr/testify v1.12.1
 	k8s.io/api v0.37.3
 	k8s.io/apimachinery v0.37.3
