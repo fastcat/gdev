@@ -3,7 +3,9 @@ package github
 import (
 	"context"
 	"encoding/json/v2"
+	"errors"
 	"fmt"
+	"io"
 	"os"
 	"slices"
 	"strings"
@@ -113,6 +115,10 @@ func checkLoggedIn(ctx context.Context, opts GHLoginOpts) (needLogin, needReconf
 	}
 	var auths []authEntry
 	if err := json.UnmarshalRead(res.Stdout(), &auths); err != nil {
+		if errors.Is(err, io.ErrUnexpectedEOF) {
+			// not logged in anywhere
+			return true, false, nil
+		}
 		return true, false, err
 	}
 	idx := slices.IndexFunc(auths, func(a authEntry) bool {
