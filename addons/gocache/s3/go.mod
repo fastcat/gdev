@@ -6,9 +6,9 @@ require (
 	fastcat.org/go/gdev v0.17.0
 	fastcat.org/go/gdev/addons/gocache v0.17.0
 	github.com/aws/aws-sdk-go-v2 v1.49.0
-	github.com/aws/aws-sdk-go-v2/config v1.33.25
+	github.com/aws/aws-sdk-go-v2/config v1.33.26
 	github.com/aws/aws-sdk-go-v2/service/s3 v1.117.1
-	github.com/aws/smithy-go v1.28.12
+	github.com/aws/smithy-go v1.28.13
 )
 
 require (
