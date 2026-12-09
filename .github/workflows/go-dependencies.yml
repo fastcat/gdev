@@ -33,15 +33,15 @@ jobs:
     # https://github.com/actions/go-dependency-submission/issues/94#issuecomment-4389238818
 
     - name: Submit Dependencies (root)
-      uses: actions/go-dependency-submission@d8e94db4b21a36970e655b4a264012637180f5fc
+      uses: actions/go-dependency-submission@5a46dd3f026115ac2f8890c7de76c21f428a77de
       with:
           go-mod-path: go.mod
     - name: Submit Dependencies (gdev)
       # this should get almost everything
-      uses: actions/go-dependency-submission@d8e94db4b21a36970e655b4a264012637180f5fc
+      uses: actions/go-dependency-submission@5a46dd3f026115ac2f8890c7de76c21f428a77de
       with:
           go-mod-path: examples/gdev/go.mod
     - name: Submit Dependencies (mage)
-      uses: actions/go-dependency-submission@d8e94db4b21a36970e655b4a264012637180f5fc
+      uses: actions/go-dependency-submission@5a46dd3f026115ac2f8890c7de76c21f428a77de
       with:
           go-mod-path: magefiles/go.mod
