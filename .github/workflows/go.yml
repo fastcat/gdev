@@ -65,5 +65,11 @@ jobs:
     - name: Golangci-lint
       uses: golangci/golangci-lint-action@v9
       # can use latest release nowadays
+
     - name: Other Lint
       run: go tool mage -v lint:other
+
+    - name: Verify modernization
+      run: |
+        go fix work
+        git diff --exit-code
