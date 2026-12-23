@@ -1,6 +1,8 @@
 package internal
 
-import "strconv"
+import (
+	"strconv"
+)
 
 type Config struct {
 	FakeServerImage string
