@@ -49,7 +49,7 @@ func setupK8SService(cfg *internal.Config) error {
 						WithAppProtocol("http").
 						WithPort(int32(cfg.ExposedPort)).
 						WithNodePort(int32(cfg.ExposedPort)).
-						WithTargetPort(intstr.FromInt(cfg.ExposedPort)),
+						WithTargetPort(intstr.FromInt32(int32(cfg.ExposedPort))),
 					).
 					WithSelector(appSelector.MatchLabels),
 				),

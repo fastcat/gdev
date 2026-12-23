@@ -1,6 +1,9 @@
 package gcs
 
 import (
+	"fmt"
+	"math"
+
 	"fastcat.org/go/gdev/addons"
 	"fastcat.org/go/gdev/addons/gcs/internal"
 	"fastcat.org/go/gdev/addons/stack"
@@ -37,6 +40,8 @@ func initialize() error {
 	}
 	if addon.Config.ExposedPort == 0 {
 		addon.Config.ExposedPort = DefaultExposedPort
+	} else if addon.Config.ExposedPort <= 0 || addon.Config.ExposedPort > math.MaxUint16 {
+		return fmt.Errorf("gdev/gcs: invalid ExposedPort=%d", addon.Config.ExposedPort)
 	}
 
 	for _, hook := range addon.Config.StackHooks {
