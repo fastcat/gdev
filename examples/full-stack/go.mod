@@ -10,7 +10,7 @@ require (
 	fastcat.org/go/gdev/addons/k8s v0.17.0
 	fastcat.org/go/gdev/addons/postgres v0.17.0
 	github.com/go-chi/chi/v5 v5.5.0
-	github.com/jackc/pgx/v5 v5.13.0
+	github.com/jackc/pgx/v5 v5.14.0
 	github.com/mattn/go-sqlite3 v1.14.55
 	github.com/stretchr/testify v1.12.1
 	k8s.io/api v0.38.0
@@ -66,7 +66,7 @@ require (
 	github.com/inconshreveable/mousetrap v1.1.0 // indirect
 	github.com/jackc/pgpassfile v1.0.0 // indirect
 	github.com/jackc/pgservicefile v0.0.0-20240606120523-5a60cdf6a761 // indirect
-	github.com/jackc/puddle/v2 v2.2.3 // indirect
+	github.com/jackc/puddle/v2 v2.2.4 // indirect
 	github.com/jedib0t/go-pretty/v6 v6.9.6 // indirect
 	github.com/leodido/go-urn v1.5.0 // indirect
 	github.com/mattn/go-colorable v0.1.16 // indirect
